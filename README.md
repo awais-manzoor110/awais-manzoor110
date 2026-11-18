@@ -1,196 +1,123 @@
-<h1 align="center">Hi 👋, I'm Rana Awais Manzoor</h1>
-<h3 align="center">Senior QA Automation Engineer | Web • Mobile • Desktop • API</h3>
-<h4 align="center">Building AI-assisted, agentic test automation 🤖</h4>
+<h1 align="center">Rana Awais Manzoor</h1>
+<h3 align="center">Senior QA Automation Engineer (SDET) · Playwright · Cypress · Selenium · Appium</h3>
+<p align="center">Test automation for web, mobile, desktop and API apps, much of it written with AI coding agents.<br/>Available for freelance, contract and full-time remote work.</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/awaismanzoor110" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://github.com/awais-manzoor110?tab=repositories" target="blank">
-    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="repos" />
-  </a>
+  <a href="https://awais-manzoor-qa.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-141613?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio" /></a>
+  <a href="https://linkedin.com/in/awaismanzoor110"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="https://www.upwork.com/freelancers/~019138e3ce881be2f4"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="upwork" /></a>
+  <a href="mailto:ranaawaismanzoor@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
 </p>
 
 ---
 
-### 🚀 About Me
+### About me
 
-QA Automation Engineer with **5.5+ years** of hands-on experience designing, building and scaling
-test automation frameworks for **Web, Mobile, Desktop and API** platforms.
+Senior QA Automation Engineer with **5.5+ years** building test automation frameworks from scratch
+for **web, mobile, desktop and API** platforms, and leading QA teams at fintech, e-commerce, medtech
+and business-software companies. Right now I'm the only QA engineer on an AI-driven echocardiography
+platform, validating 100+ cardiac measurements produced by CNN models.
 
-- 🔭 Currently working with **Playwright, Cypress, Selenium and Appium**
-- 🤖 I use **AI coding agents and agentic workflows** to build, extend and maintain suites — faster to write, faster to fix
-- 🏗️ I build automation frameworks from scratch — POM, fixtures, data-driven suites, reusable API layers
-- ⚙️ I wire tests into **CI/CD** so they run on every push, not just on demand
-- 🧪 I care about the boring parts that make suites survive: stable locators, no hard waits, clean reports
-- 💬 Ask me about **Web, Mobile, Desktop and API Automation**, framework design, agentic QA, or flaky-test triage
-- 👨‍💻 All of my projects live at **[Repositories](https://github.com/awais-manzoor110?tab=repositories)**
+- 🏗️ Frameworks from scratch: page objects, fixtures, data-driven suites, reusable API layers
+- ⚙️ Wired into **CI/CD** so tests run on every push, not on demand
+- 🤖 **AI coding agents** for scaffolding, refactors and failure triage, with every line reviewed
+- 🧪 The boring parts that keep suites alive: stable locators, no hard waits, readable reports
+
+**Portfolio:** [awais-manzoor-qa.netlify.app](https://awais-manzoor-qa.netlify.app/)
 
 ---
 
-### 🧰 What I Do
+### 📈 Results
+
+| Outcome | Where |
+|---|---|
+| Release regression **2 hours → 10 minutes** in 2 months | AI echocardiography platform |
+| Release testing **24 hours → 6 hours** in 6 months | Haier Pakistan (JoChaho, Manafa) |
+| **12 test-quality rules** enforced before an AI agent's test is saved | [Playwright Dialect](https://github.com/awais-manzoor110/playwright-dialect) (open source) |
+| **100% Job Success** on Upwork · **14** LinkedIn recommendations | Clients and teammates |
+
+---
+
+### 📌 Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**playwright-dialect**](https://github.com/awais-manzoor110/playwright-dialect) | Teaches AI coding agents to write Playwright tests in a project's house style. A pre-write hook blocks tests that break 12 quality rules. Zero dependencies, MIT. |
+| [**TMDB**](https://github.com/awais-manzoor110/TMDB) | Playwright + TypeScript suite for The Movie Database: 7 specs, 5 page objects, 5-shard GitHub Actions CI. |
+| [**Playwright-Tests-TypeScript**](https://github.com/awais-manzoor110/Playwright-Tests-TypeScript) | UI and API tests against demoqa.com, with Book Store API flows using Faker data. |
+| [**Playwirght_E2E_flow**](https://github.com/awais-manzoor110/Playwirght_E2E_flow) | Full purchase flow on the Demoblaze store with the Page Object Model. |
+| [**OpenWeatherMap**](https://github.com/awais-manzoor110/OpenWeatherMap) | Selenium + Pytest: search, alerts, °C/°F and forecast checks across 3 browsers, Allure reports. |
+| [**Swag_Labs_E2E_Suite**](https://github.com/awais-manzoor110/Swag_Labs_E2E_Suite) | Selenium + Pytest login-to-checkout flow with parametrized test data. |
+
+---
+
+### 🧰 What I work with
 
 | Area | Tooling |
 |---|---|
-| **AI / Agentic QA** | Claude Code, OpenAI Codex, GitHub Copilot, MCP servers, Playwright MCP, LLM-assisted test generation & triage, prompt engineering |
-| **Web Automation** | Playwright, Cypress, Selenium WebDriver, Puppeteer |
-| **Mobile Automation** | Appium (Android & iOS) |
-| **Desktop Automation** | WinAppDriver |
-| **API Automation** | Playwright API, Cypress, Postman / Newman, Python Requests, REST Assured basics |
+| **AI / Agentic QA** | Claude Code, OpenAI Codex, GitHub Copilot, MCP servers, Playwright MCP, LLM-assisted test generation & triage |
+| **Web** | Playwright, Cypress, Selenium WebDriver, Puppeteer |
+| **Mobile** | Appium (Android, iOS, Flutter) |
+| **Desktop** | WinAppDriver |
+| **API** | Playwright API, Cypress, Postman / Newman, Python Requests, REST Assured basics |
 | **Languages** | TypeScript, JavaScript, Python, Java |
-| **CI/CD & DevOps** | GitHub Actions, Jenkins, Docker, Git, Linux |
+| **CI/CD & DevOps** | GitHub Actions, Azure DevOps, Jenkins, Docker, Git, Linux |
+| **Performance** | JMeter, K6, BlazeMeter |
 | **Reporting** | Allure, Playwright HTML Report, Mochawesome |
-| **Test Management** | Zephyr, TestRail, Jira, Excel-based test suites |
+| **Test management** | Zephyr, TestRail, Jira, Azure DevOps |
 | **Databases** | MySQL, PostgreSQL, Redis |
-| **Performance** | JMeter, k6 (basics) |
 
 ---
 
-### 📄 Experience Highlights
+### 🤖 How I use AI in QA
 
-- **5.5+ years** in automated and manual testing of Web, Mobile and Desktop applications.
-- Built and maintained end-to-end automation frameworks in **Playwright (TS)**, **Cypress** and
-  **Selenium**, cutting regression cycles from days to hours.
-- Designed **API automation suites** with Playwright, Postman and Python Requests, including
-  auth flows, schema validation and contract checks.
-- Integrated suites into **CI pipelines** (GitHub Actions / Jenkins) with parallel execution,
-  Dockerised runs and automated reporting.
-- Owned test strategy, planning and documentation using **Zephyr / TestRail / Jira** — from
-  requirement review through to release sign-off.
-- Strong communicator: work directly with developers, product and stakeholders to turn business
-  objectives into clear, testable requirements and ship quality releases.
-- Adopted **AI/agentic workflows** into the QA process — test scaffolding, failure triage and
-  large-scale refactors — significantly reducing time-to-automate for new features.
-- Mentored junior QA engineers on automation practices, code reviews, debugging and
-  effective (and safe) use of AI coding agents.
+- **Agentic test authoring:** agents scaffold page objects, fixtures and specs from tickets or a recorded flow; I review and harden every line.
+- **Failure triage:** traces and logs go to an agent to separate real regressions from flaky selectors and environment noise.
+- **Resilient locators:** role- and accessibility-based locators, with brittle XPath refactored across a whole suite in one pass.
+- **Test data:** edge-case-heavy datasets and API payloads instead of hand-written fixtures.
+- **Migrations at scale:** Selenium → Playwright and JS → TS, applied consistently across hundreds of files.
+
+> AI writes the first draft; I own the quality bar. A generated test still has to be deterministic and green for the right reason.
 
 ---
 
-### 🤖 AI-Assisted & Agentic QA
+### ✍️ Articles
 
-AI is part of my daily workflow, not a side experiment. It's how I keep coverage growing
-without the maintenance cost growing with it.
-
-- **My daily agents** — **Claude Code**, **OpenAI Codex** and **GitHub Copilot**, each where it's
-  strongest: agents for multi-file refactors and whole-feature suites, Copilot for inline
-  completion while I'm writing a spec.
-- **Agentic test authoring** — I drive AI coding agents to scaffold page objects, fixtures and specs
-  from requirements, tickets or a recorded flow, then review and harden every line myself.
-  Boilerplate takes minutes instead of hours.
-- **AI-assisted failure triage** — feed failing runs, traces and logs to an agent to separate *real
-  regressions* from *flaky selectors* and *environment noise*, so the team debugs the right thing first.
-- **Self-healing & resilient locators** — use AI to suggest stable, role/accessibility-based locators
-  and refactor brittle XPath/CSS across a whole suite in one pass.
-- **Test data generation** — generate realistic, edge-case-heavy datasets and API payloads
-  (boundary values, invalid states, localisation) instead of hand-writing fixtures.
-- **Coverage gap analysis** — point an agent at the app, the specs and the requirements to surface
-  untested paths, missing negative cases and dead tests.
-- **Browser-driving agents** — **Playwright MCP** for exploratory runs and for turning a manual
-  reproduction into a working automated test.
-- **Framework migrations at scale** — agent-assisted refactors (e.g. Selenium ➜ Playwright,
-  JS ➜ TS) applied consistently across hundreds of files.
-- **Docs & reporting** — auto-generated test plans, release notes and readable failure summaries
-  for non-technical stakeholders.
-
-> 🧠 **My take:** AI writes the first draft, I own the quality bar. Every generated test still has to
-> be reviewed, deterministic, and green for the right reason — otherwise it's just faster flakiness.
+- [How I cut release regression testing from 2 hours to 10 minutes](https://awais-manzoor-qa.netlify.app/articles/cutting-release-regression-from-2-hours-to-10-minutes)
+- [12 test-quality invariants that stop flaky tests before they are written](https://awais-manzoor-qa.netlify.app/articles/test-quality-invariants-that-stop-flaky-tests)
+- [Teaching AI coding agents to write Playwright tests in your house style](https://awais-manzoor-qa.netlify.app/articles/teaching-ai-agents-to-write-playwright-tests)
 
 ---
 
-### ⚡ Fun Fact
+### 🛠️ Tools
 
-> Did you know that QA Automation Engineers are the modern-day wizards of the tech world?
-> Armed with enchanted code spells, they summon automated test potions, fend off the dark forces
-> of software bugs, and make digital dreams come true with their keyboard wands! 🧙‍♂️💻🪄
-
----
-
-<h3 align="left">🛠️ Languages and Tools</h3>
 <p align="left">
-  <a href="https://playwright.dev" target="_blank" rel="noreferrer">
-    <img src="https://playwright.dev/img/playwright-logo.svg" alt="playwright" width="40" height="40"/>
-  </a>
-  <a href="https://www.cypress.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/>
-  </a>
-  <a href="https://www.selenium.dev" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/>
-  </a>
-  <a href="https://appium.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/appium.svg" alt="appium" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/puppeteer/puppeteer" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/pptrdev/pptrdev-official.svg" alt="puppeteer" width="40" height="40"/>
-  </a>
-  <a href="https://www.postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="40" height="40"/>
-  </a>
-  <a href="https://www.jenkins.io" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.atlassian.com/software/jira" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/atlassian_jira/atlassian_jira-icon.svg" alt="jira" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  <a href="https://redis.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/>
-  </a>
-  <a href="https://jmeter.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/apache_jmeter/apache_jmeter-icon.svg" alt="jmeter" width="40" height="40"/>
-  </a>
+  <a href="https://playwright.dev"><img src="https://playwright.dev/img/playwright-logo.svg" alt="playwright" width="36" height="36"/></a>
+  <a href="https://www.cypress.io"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="36" height="36"/></a>
+  <a href="https://www.selenium.dev"><img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="36" height="36"/></a>
+  <a href="https://appium.io"><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/appium.svg" alt="appium" width="36" height="36"/></a>
+  <a href="https://www.postman.com"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="36" height="36"/></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="36" height="36"/></a>
+  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="36" height="36"/></a>
+  <a href="https://github.com/features/actions"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github actions" width="36" height="36"/></a>
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="36" height="36"/></a>
+  <a href="https://jmeter.apache.org/"><img src="https://www.vectorlogo.zone/logos/apache_jmeter/apache_jmeter-icon.svg" alt="jmeter" width="36" height="36"/></a>
 </p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="claude code" />
   <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="codex" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="mcp" />
   <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="copilot" />
   <img src="https://img.shields.io/badge/Playwright%20MCP-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="playwright mcp" />
 </p>
 
 ---
 
-<h3 align="left">🤝 Connect with me</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/awaismanzoor110" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/rana_awais110" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" />
-  </a>
-</p>
+### 🤝 Work with me
+
+Freelance, contract or full-time remote. I overlap with US, UK, EU and APAC hours and usually reply within one business day.
+
+**[Portfolio](https://awais-manzoor-qa.netlify.app/)** · **[LinkedIn](https://linkedin.com/in/awaismanzoor110)** · **[Upwork](https://www.upwork.com/freelancers/~019138e3ce881be2f4)** · **ranaawaismanzoor@gmail.com**
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=awais-manzoor110&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
