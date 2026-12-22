@@ -43,9 +43,9 @@ platform, validating 100+ cardiac measurements produced by CNN models.
 | Project | What it shows |
 |---|---|
 | [**playwright-dialect**](https://github.com/awais-manzoor110/playwright-dialect) | Teaches AI coding agents to write Playwright tests in a project's house style. A pre-write hook blocks tests that break 12 quality rules. Zero dependencies, MIT. |
-| [**TMDB**](https://github.com/awais-manzoor110/TMDB) | Playwright + TypeScript suite for The Movie Database: 7 specs, 5 page objects, 5-shard GitHub Actions CI. |
+| [**TMDB**](https://github.com/awais-manzoor110/TMDB) | Playwright + TypeScript suite for The Movie Database: 7 specs, 5 page objects, 6-shard GitHub Actions CI. |
 | [**Playwright-Tests-TypeScript**](https://github.com/awais-manzoor110/Playwright-Tests-TypeScript) | UI and API tests against demoqa.com, with Book Store API flows using Faker data. |
-| [**Playwirght_E2E_flow**](https://github.com/awais-manzoor110/Playwirght_E2E_flow) | Full purchase flow on the Demoblaze store with the Page Object Model. |
+| [**Playwright_E2E_flow**](https://github.com/awais-manzoor110/Playwright_E2E_flow) | Full purchase flow on the Demoblaze store with the Page Object Model. |
 | [**OpenWeatherMap**](https://github.com/awais-manzoor110/OpenWeatherMap) | Selenium + Pytest: search, alerts, °C/°F and forecast checks across 3 browsers, Allure reports. |
 | [**Swag_Labs_E2E_Suite**](https://github.com/awais-manzoor110/Swag_Labs_E2E_Suite) | Selenium + Pytest login-to-checkout flow with parametrized test data. |
 
